@@ -15,13 +15,21 @@
     <p>&nbsp;&nbsp;&nbsp;&nbsp;</p>
     <img src="images/pshlogo.png" alt="PSH Logo">
 </div>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="Services.html">Services</a>
-        <a href="doctor.html">Staff</a>
-        <a href="#appointment">Appointment</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<nav>
+    <a href="index.html">Home</a>
+
+    <div class="dropdown">
+        <a href="">Services</a>
+        <div class="dropdown-content">
+            <a href="Services.html">What We Offer</a>
+            <a href="doctor.html">Staff</a>
+            <a href="inpatient.html">Inpatient Services</a>
+            <a href="outpatient.html">Outpatient Services</a>
+        </div>
+    </div>
+    <a href="About.html">About Us</a>
+    <a href="#contact">Contact</a>
+</nav>
 </header>
 
 <section class="hero" id="home">
@@ -42,19 +50,22 @@
 
 <section class="stats">
     <div class="stat-box">
-      <img src="images/doc1.png" alt="doctors" style="width:100px; height: 100px;">
+      <img src="images/doc.png" alt="doctors" style="width:100px; height: 100px;">
         <h2>50+</h2>
         <p>Qualified Doctors</p>
     </div>
     <div class="stat-box">
+        <img src="images/open.png" alt="doctors" style="width:100px; height: 100px;">
         <h2>24/7</h2>
         <p>Emergency Service</p>
     </div>
     <div class="stat-box">
+         <img src="images/bed.png" alt="doctors" style="width:100px; height: 100px;">
         <h2>100+</h2>
         <p>Hospital Beds</p>
     </div>
     <div class="stat-box">
+        <img src="images/patient.png" alt="doctors" style="width:100px; height: 100px;">
         <h2>2K+</h2>
         <p>Happy Patients</p>
     </div>
@@ -126,15 +137,40 @@
 
     <div class="section-title">
         <h2>Book an Appointment</h2>
-        <p>Schedule your visit with our specialists</p>
+        <p>Schedule your visit with us</p>
     </div>
 
     <div class="appointment-wrapper">
 
-        <!-- LEFT : FORM -->
+        <!-- LEFT CONTACT INFO -->
+        <div class="contact-info">
+
+            <h2>Get in touch with us</h2>
+
+            <div class="info-box">
+                <h3>Visit us</h3>
+                <p>Foster Court, 107 Foster Road, Walu Bay, Suva, Fiji<br> 1st Legalega Lane, Nadi</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Give us a ring</h3>
+                <p><b>Suva :</b>(679)892 2265 <br>  <b>Nadi :</b>(679) 892 2241</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Opening Hours</h3>
+                <p><b>24/7 - NADI</b> <BR> <b> 6am to 6pm - Suva</b></p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT FORM -->
         <form>
+
             <input type="text" placeholder="Full Name" required>
+
             <input type="email" placeholder="Email Address" required>
+
             <input type="tel" placeholder="Phone Number" required>
 
             <select required>
@@ -150,16 +186,8 @@
             <textarea rows="4" placeholder="Describe your symptoms (optional)"></textarea>
 
             <button type="submit">Confirm Appointment</button>
+
         </form>
-
-        <!-- RIGHT : MAPS -->
-        <div class="appointment-map">
-
-           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1274.4257286893353!2d177.45544227095573!3d-17.750467851777714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6e175ba8fdf0d50b%3A0x4cdbea7db0d739f0!2sPacific%20Specialist%20Healthcare!5e0!3m2!1sen!2sfj!4v1772663667894!5m2!1sen!2sfj" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2299.7722309068927!2d178.42833981797565!3d-18.12762501934508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6e1bde9b2776d101%3A0xb483e72c5f8fd88e!2sPacific%20Specialist%20Healthcare!5e0!3m2!1sen!2sfj!4v1772664025233!5m2!1sen!2sfj" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-        </div>
 
     </div>
 
@@ -168,7 +196,7 @@
 <footer id="contact">
     <h3>Pacific Specialist Healthcare</h3>
     <p>1st Legalega road, Nadi</p>
-    <p>Phone: +679 000 0000 | Email: info@pshhospital.com</p>
+    <p>Phone: NADI +679 892 2241 <br> SUVA +679 892 2265  | Email: info@pshhospital.com</p>
     <p>© 2026 PSH Hospitals. All Rights Reserved.</p>
 </footer>
 
