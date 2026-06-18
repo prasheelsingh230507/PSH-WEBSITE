@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Careers | Join Our Team</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* Hero Section */
+.hero{
+    background:linear-gradient(135deg,#050d18,#0d6efd);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    max-width:700px;
+    margin:auto;
+}
+
+/* Careers Section */
+.careers{
+    max-width:1200px;
+    margin:60px auto;
+    padding:0 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#666;
+}
+
+/* Vacancy Cards */
+.vacancy-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+}
+
+.vacancy-card{
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s ease;
+    border-top:5px solid #0d6efd;
+}
+
+.vacancy-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.15);
+}
+
+.vacancy-card h3{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.job-details{
+    margin-bottom:20px;
+}
+
+.job-details p{
+    margin:8px 0;
+    color:#555;
+}
+
+.job-description{
+    line-height:1.7;
+    color:#666;
+    margin-bottom:25px;
+}
+
+/* Apply Button */
+.apply-btn{
+    display:inline-block;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    padding:12px 24px;
+    border-radius:8px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.apply-btn:hover{
+    background:#084db8;
+}
+
+/* CTA Section */
+.careers-cta{
+    background:white;
+    text-align:center;
+    padding:50px 20px;
+    margin-top:60px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.careers-cta h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.careers-cta p{
+    color:#666;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:25px;
+}
+
+/* Footer */
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:60px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .vacancy-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+ <!-- NAVBAR -->
+  <header>
+    <div class="logo">
+      <img src="images/logo.png" alt="PSH Logo">
+      <img src="images/pshlogo.png" alt="PSH Logo">
+    </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+
+      <div class="dropdown">
+        <a href="#">Services</a>
+        <div class="dropdown-content">
+          <a href="Services.html">What We Offer</a>
+          <a href="doctor.html">Staff</a>
+          <a href="inpatient.html">Inpatient Services</a>
+          <a href="outpatient.html">Outpatient Services</a>
+        </div>
+      </div>
+
+       <div class="dropdown">
+        <a href="">About Us</a>
+        <div class="dropdown-content">
+    <a href="About.html">Who We are</a>
+     <a href="careers.html">Vacancy</a>
+     </div>
+    </div>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+<body>
+
+<section class="hero">
+    <h1>Career Opportunities</h1>
+    <p>
+        Join our dedicated team of healthcare professionals and help us
+        deliver exceptional care to our patients and communities.
+    </p>
+</section>
+
+<section class="careers">
+
+    <div class="section-title">
+        <h2>Current Vacancies</h2>
+        <p>Explore available positions and become part of our growing team.</p>
+    </div>
+
+    <div class="vacancy-grid">
+
+        <div class="vacancy-card">
+            <h3>Registered Nurse</h3>
+
+            <div class="job-details">
+                <p><strong>Location:</strong> Suva, Fiji</p>
+                <p><strong>Department:</strong> Nursing Services</p>
+                <p><strong>Employment Type:</strong> Full-Time</p>
+            </div>
+
+            <div class="job-description">
+                We are seeking a compassionate and experienced Registered
+                Nurse to provide high-quality patient care and support
+                clinical operations.
+            </div>
+
+            <a href="apply.html" class="apply-btn">Apply Now</a>
+        </div>
+
+        <div class="vacancy-card">
+            <h3>Medical Laboratory Technologist</h3>
+
+            <div class="job-details">
+                <p><strong>Location:</strong> Suva, Fiji</p>
+                <p><strong>Department:</strong> Laboratory Services</p>
+                <p><strong>Employment Type:</strong> Full-Time</p>
+            </div>
+
+            <div class="job-description">
+                Perform laboratory testing, maintain quality standards,
+                and contribute to accurate diagnostic services.
+            </div>
+
+            <a href="apply.html" class="apply-btn">Apply Now</a>
+        </div>
+
+        <div class="vacancy-card">
+            <h3>IT Support Officer</h3>
+
+            <div class="job-details">
+                <p><strong>Location:</strong> Suva, Fiji</p>
+                <p><strong>Department:</strong> Information Technology</p>
+                <p><strong>Employment Type:</strong> Full-Time</p>
+            </div>
+
+            <div class="job-description">
+                Provide technical support, maintain hospital systems,
+                and assist staff with hardware and software issues.
+            </div>
+
+            <a href="apply.html" class="apply-btn">Apply Now</a>
+        </div>
+
+        <div class="vacancy-card">
+            <h3>Receptionist</h3>
+
+            <div class="job-details">
+                <p><strong>Location:</strong> Suva, Fiji</p>
+                <p><strong>Department:</strong> Administration</p>
+                <p><strong>Employment Type:</strong> Full-Time</p>
+            </div>
+
+            <div class="job-description">
+                Deliver excellent customer service, manage appointments,
+                and support front-office operations.
+            </div>
+
+            <a href="apply.html" class="apply-btn">Apply Now</a>
+        </div>
+
+    </div>
+
+    <div class="careers-cta">
+        <h2>Don't See a Suitable Position?</h2>
+
+        <p>
+            We are always interested in hearing from talented professionals.
+            Send your CV to careers@yourorganization.com and we will keep
+            your details on file for future opportunities.
+        </p>
+
+        <a href="mailto:careers@yourorganization.com" class="apply-btn">
+            Submit Your CV
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Your Organization. All Rights Reserved.
+</footer>
+
+</body>
+</html>

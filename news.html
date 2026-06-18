@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest News | Organization Name</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+        }
+
+        /* Hero Section */
+        .hero{
+            background:linear-gradient(135deg,#0a0a03,#0d6efd);
+            color:white;
+            text-align:center;
+            padding:80px 20px;
+        }
+
+        .hero h1{
+            font-size:3rem;
+            margin-bottom:10px;
+        }
+
+        .hero p{
+            font-size:1.1rem;
+            opacity:0.9;
+        }
+
+        /* NEWZ Section */
+        .newz-section{
+            max-width:1300px;
+            margin:60px auto;
+            padding:0 20px;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .section-title h2{
+            font-size:2rem;
+            color:#0d6efd;
+            margin-bottom:10px;
+        }
+
+        .section-title p{
+            color:#666;
+        }
+
+        .newz-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:30px;
+        }
+
+        /* NEWZ Card */
+        .newz-card{
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+            text-decoration:none;
+            color:inherit;
+            box-shadow:0 4px 15px rgba(0,0,0,0.08);
+            transition:all 0.3s ease;
+        }
+
+        .newz-card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 12px 30px rgba(0,0,0,0.15);
+        }
+
+        .newz-card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .newz-content{
+            padding:25px;
+        }
+
+        .newz-date{
+            font-size:0.85rem;
+            color:#0d6efd;
+            font-weight:600;
+            margin-bottom:10px;
+        }
+
+        .newz-content h3{
+            font-size:1.3rem;
+            margin-bottom:12px;
+            line-height:1.4;
+        }
+
+        .newz-content p{
+            color:#666;
+            line-height:1.6;
+            margin-bottom:15px;
+        }
+
+        .read-more{
+            color:#0d6efd;
+            font-weight:600;
+        }
+
+        footer{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:60px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        <img src="images/logo.png" alt="PSH Logo">
+        <img src="images/pshlogo.png" alt="PSH Logo">
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="#">Services</a>
+            <div class="dropdown-content">
+                <a href="Services.html">What We Offer</a>
+                <a href="doctor.html">Staff</a>
+                <a href="inpatient.html">Inpatient Services</a>
+                <a href="outpatient.html">Outpatient Services</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="#">About Us</a>
+            <div class="dropdown-content">
+                <a href="About.html">Who We are</a>
+                <a href="careers.html">Vacancy</a>
+            </div>
+        </div>
+
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Latest News</h1>
+    <p>Stay updated with our latest announcements, achievements, and healthcare developments.</p>
+</section>
+
+<!-- NEWS -->
+<section class="newz-section">
+
+    <div class="section-title">
+        <h2>News & Updates</h2>
+        <p>Explore the latest stories from our organization.</p>
+    </div>
+
+    <div class="newz-grid">
+
+        <a href="news-article-1.html" class="newz-card">
+            <img src="images/news1.jpg" alt="News Image">
+            <div class="newz-content">
+                <div class="newz-date">15 June 2026</div>
+                <h3>New Specialist Wing Officially Opens</h3>
+                <p>
+                    Our newly expanded specialist wing is now operational,
+                    providing advanced healthcare services and patient care.
+                </p>
+                <span class="read-more">Read Full Article →</span>
+            </div>
+        </a>
+
+        <a href="news-article-2.html" class="newz-card">
+            <img src="images/news2.jpg" alt="News Image">
+            <div class="newz-content">
+                <div class="newz-date">10 June 2026</div>
+                <h3>Community Health Awareness Program Launch</h3>
+                <p>
+                    Our outreach initiative aims to educate communities on
+                    preventive healthcare and healthy living.
+                </p>
+                <span class="read-more">Read Full Article →</span>
+            </div>
+        </a>
+
+        <a href="news-article-3.html" class="newz-card">
+            <img src="images/news3.jpg" alt="News Image">
+            <div class="newz-content">
+                <div class="newz-date">05 June 2026</div>
+                <h3>Advanced Diagnostic Equipment Installed</h3>
+                <p>
+                    The organization has invested in modern diagnostic
+                    technology to improve patient outcomes and efficiency.
+                </p>
+                <span class="read-more">Read Full Article →</span>
+            </div>
+        </a>
+
+        <a href="news-article-4.html" class="newz-card">
+            <img src="images/news4.jpg" alt="News Image">
+            <div class="newz-content">
+                <div class="newz-date">28 May 2026</div>
+                <h3>Healthcare Excellence Award Received</h3>
+                <p>
+                    We are proud to receive recognition for excellence in
+                    healthcare service delivery and patient care.
+                </p>
+                <span class="read-more">Read Full Article →</span>
+            </div>
+        </a>
+
+        <a href="news-article-5.html" class="newz-card">
+            <img src="images/news5.jpg" alt="News Image">
+            <div class="newz-content">
+                <div class="newz-date">20 May 2026</div>
+                <h3>New Telehealth Services Introduced</h3>
+                <p>
+                    Patients can now access specialist consultations remotely
+                    through our secure telehealth platform.
+                </p>
+                <span class="read-more">Read Full Article →</span>
+            </div>
+        </a>
+
+        <a href="news-article-6.html" class="newz-card">
+            <img src="images/news6.jpg" alt="News Image">
+            <div class="newz-content">
+                <div class="newz-date">12 May 2026</div>
+                <h3>Medical Team Participates in International Conference</h3>
+                <p>
+                    Our specialists shared insights and innovations with
+                    healthcare professionals from around the world.
+                </p>
+                <span class="read-more">Read Full Article →</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Organization Name. All Rights Reserved.
+</footer>
+
+</body>
+</html>
